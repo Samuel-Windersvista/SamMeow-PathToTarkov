@@ -24,3 +24,15 @@ x86/
 [Bb]in/
 [Oo]bj/
 [Ll]og/
+
+# --- home-repo cleanup 2026-11 ---
+node_modules/
+build/
+bin/
+obj/
+dist/
+*.zip
+*.7z
+*.msp
+.env*副本2026*
+
